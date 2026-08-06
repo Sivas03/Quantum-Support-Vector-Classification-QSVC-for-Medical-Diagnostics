@@ -1,0 +1,128 @@
+{
+  "Angle Encoding": {
+    "type": "quantum",
+    "auc_mean": 0.6355,
+    "auc_std": 0.0792,
+    "f1_mean": 0.3776,
+    "sens_mean": 0.6402,
+    "spec_mean": 0.5776,
+    "brier_mean": 0.152,
+    "fold_aucs": [
+      0.6750336172120126,
+      0.4813984760197221,
+      0.6405199462124608,
+      0.6866319444444445,
+      0.6940104166666667
+    ]
+  },
+  "Pauli XYZ": {
+    "type": "quantum",
+    "auc_mean": 0.6351,
+    "auc_std": 0.0372,
+    "f1_mean": 0.3766,
+    "sens_mean": 0.5895,
+    "spec_mean": 0.6271,
+    "brier_mean": 0.1526,
+    "fold_aucs": [
+      0.6001792917974003,
+      0.6109367996414163,
+      0.6548632900044824,
+      0.6102430555555556,
+      0.6992187500000001
+    ]
+  },
+  "IQP Encoding": {
+    "type": "quantum",
+    "auc_mean": 0.6254,
+    "auc_std": 0.0428,
+    "f1_mean": 0.3193,
+    "sens_mean": 0.5808,
+    "spec_mean": 0.5281,
+    "brier_mean": 0.1544,
+    "fold_aucs": [
+      0.6302106678619454,
+      0.6037651277454056,
+      0.5741819811743613,
+      0.7026909722222222,
+      0.6163194444444444
+    ]
+  },
+  "ZZ (reps=2, lin)": {
+    "type": "quantum",
+    "auc_mean": 0.5557,
+    "auc_std": 0.0516,
+    "f1_mean": 0.1731,
+    "sens_mean": 0.146,
+    "spec_mean": 0.8737,
+    "brier_mean": 0.1565,
+    "fold_aucs": [
+      0.49439713133124163,
+      0.6494845360824743,
+      0.5486329000448229,
+      0.5572916666666666,
+      0.5286458333333333
+    ]
+  },
+  "ZZ (reps=1, lin)": {
+    "type": "quantum",
+    "auc_mean": 0.4918,
+    "auc_std": 0.0695,
+    "f1_mean": 0.1964,
+    "sens_mean": 0.1797,
+    "spec_mean": 0.8488,
+    "brier_mean": 0.1579,
+    "fold_aucs": [
+      0.5051546391752578,
+      0.581353653070372,
+      0.42088749439713136,
+      0.5477430555555556,
+      0.40364583333333337
+    ]
+  },
+  "_wilcoxon_vs_angle_encoding": {
+    "SVM (RBF)": {
+      "mean_delta_auc": -0.0308,
+      "t_stat": -1.2766,
+      "t_p_value": 0.2708,
+      "t_significant": false,
+      "wilcoxon_p": 0.3125,
+      "wilcoxon_note": "min achievable p=0.0625 with n=5 folds",
+      "bonferroni_alpha": 0.0125
+    },
+    "Random Forest": {
+      "mean_delta_auc": -0.0653,
+      "t_stat": -1.3635,
+      "t_p_value": 0.2444,
+      "t_significant": false,
+      "wilcoxon_p": 0.3125,
+      "wilcoxon_note": "min achievable p=0.0625 with n=5 folds",
+      "bonferroni_alpha": 0.0125
+    },
+    "XGBoost": {
+      "mean_delta_auc": -0.0401,
+      "t_stat": -0.8317,
+      "t_p_value": 0.4523,
+      "t_significant": false,
+      "wilcoxon_p": 0.8125,
+      "wilcoxon_note": "min achievable p=0.0625 with n=5 folds",
+      "bonferroni_alpha": 0.0125
+    },
+    "Logistic Reg": {
+      "mean_delta_auc": -0.043,
+      "t_stat": -1.2404,
+      "t_p_value": 0.2826,
+      "t_significant": false,
+      "wilcoxon_p": 0.4375,
+      "wilcoxon_note": "min achievable p=0.0625 with n=5 folds",
+      "bonferroni_alpha": 0.0125
+    }
+  },
+  "_permutation_result": {
+    "observed_auc": 0.6355,
+    "null_mean": 0.5048,
+    "null_std": 0.0357,
+    "p_value": 0.005,
+    "n_permutations": 200,
+    "method": "label-shuffle, K_full fixed"
+  }
+}

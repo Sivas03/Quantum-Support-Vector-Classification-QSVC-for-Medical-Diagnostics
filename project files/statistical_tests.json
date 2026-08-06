@@ -1,0 +1,52 @@
+{
+  "best_q_name": "Angle Encoding",
+  "best_q_auc": 0.6355,
+  "permutation_test": {
+    "observed_auc": 0.6355,
+    "null_mean": 0.5048,
+    "null_std": 0.0357,
+    "p_value": 0.005,
+    "n_permutations": 200,
+    "method": "label-shuffle, K_full fixed"
+  },
+  "paired_tests": {
+    "SVM (RBF)": {
+      "mean_delta_auc": -0.0308,
+      "t_stat": -1.2766,
+      "t_p_value": 0.2708,
+      "t_significant": false,
+      "wilcoxon_p": 0.3125,
+      "wilcoxon_note": "min achievable p=0.0625 with n=5 folds",
+      "bonferroni_alpha": 0.0125
+    },
+    "Random Forest": {
+      "mean_delta_auc": -0.0653,
+      "t_stat": -1.3635,
+      "t_p_value": 0.2444,
+      "t_significant": false,
+      "wilcoxon_p": 0.3125,
+      "wilcoxon_note": "min achievable p=0.0625 with n=5 folds",
+      "bonferroni_alpha": 0.0125
+    },
+    "XGBoost": {
+      "mean_delta_auc": -0.0401,
+      "t_stat": -0.8317,
+      "t_p_value": 0.4523,
+      "t_significant": false,
+      "wilcoxon_p": 0.8125,
+      "wilcoxon_note": "min achievable p=0.0625 with n=5 folds",
+      "bonferroni_alpha": 0.0125
+    },
+    "Logistic Reg": {
+      "mean_delta_auc": -0.043,
+      "t_stat": -1.2404,
+      "t_p_value": 0.2826,
+      "t_significant": false,
+      "wilcoxon_p": 0.4375,
+      "wilcoxon_note": "min achievable p=0.0625 with n=5 folds",
+      "bonferroni_alpha": 0.0125
+    }
+  },
+  "bonferroni_alpha": 0.0125,
+  "wilcoxon_caveat": "Wilcoxon signed-rank minimum achievable p-value with n=5 folds is 0.0625 which exceeds Bonferroni \u03b1=0.0125. Paired t-test used as primary significance test."
+}

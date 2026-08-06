@@ -1,0 +1,48 @@
+{
+  "best_q_name": "Angle Encoding",
+  "test_n": 120,
+  "test_prevalence": 0.1917,
+  "youden_threshold": 0.2253,
+  "models": {
+    "QSVC": {
+      "auc": 0.623,
+      "ap": 0.2954,
+      "brier": 0.1514,
+      "f1": 0.0,
+      "sens": 0.0,
+      "spec": 1.0
+    },
+    "Random Forest": {
+      "auc": 0.7642,
+      "ap": 0.5429,
+      "brier": 0.1571,
+      "f1": 0.4583,
+      "sens": 0.4783,
+      "spec": 0.8557
+    },
+    "XGBoost": {
+      "auc": 0.749,
+      "ap": 0.5673,
+      "brier": 0.1556,
+      "f1": 0.44,
+      "sens": 0.4783,
+      "spec": 0.8351
+    },
+    "Logistic Reg": {
+      "auc": 0.7687,
+      "ap": 0.5159,
+      "brier": 0.2204,
+      "f1": 0.4578,
+      "sens": 0.8261,
+      "spec": 0.5773
+    },
+    "SVM (RBF)": {
+      "auc": 0.7163,
+      "ap": 0.3743,
+      "brier": 0.1425,
+      "f1": 0.0,
+      "sens": 0.0,
+      "spec": 1.0
+    }
+  }
+}

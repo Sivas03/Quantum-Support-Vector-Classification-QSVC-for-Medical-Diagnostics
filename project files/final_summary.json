@@ -1,0 +1,122 @@
+{
+  "experiment": {
+    "dataset": "MIMIC-III v1.4",
+    "cohort": "Cardiac ICU (ICD-9 401-429)",
+    "n_patients": 600,
+    "mortality_rate": 0.195,
+    "n_features": 6,
+    "features": [
+      "LOS_DAYS",
+      "EMERGENCY_ADMIT",
+      "CREATININE",
+      "AGE",
+      "ALBUMIN",
+      "PHOSPHATE"
+    ],
+    "cv_folds": 5
+  },
+  "best_quantum": {
+    "name": "Angle Encoding",
+    "auc_mean": 0.6355,
+    "auc_std": 0.0792,
+    "auc_ci95": [
+      0.5256,
+      0.7455
+    ],
+    "f1_mean": 0.3776,
+    "sens_mean": 0.6402,
+    "spec_mean": 0.5776
+  },
+  "best_classical": {
+    "name": "Random Forest",
+    "auc_mean": 0.7009,
+    "f1_mean": 0.3219
+  },
+  "delta_auc": -0.0653,
+  "t_test_p": 0.2444,
+  "noiseless_auc_baseline": 0.6355,
+  "shap_top_features": [
+    [
+      "LOS_DAYS",
+      0.02288
+    ],
+    [
+      "NUM_DIAGNOSES",
+      0.02148
+    ],
+    [
+      "CREATININE",
+      0.01917
+    ],
+    [
+      "EMERGENCY_ADMIT",
+      0.01073
+    ],
+    [
+      "ALBUMIN",
+      0.00828
+    ],
+    [
+      "AGE",
+      0.00392
+    ]
+  ],
+  "all_quantum_maps": {
+    "Angle Encoding": {
+      "auc": 0.6355,
+      "f1": 0.3776,
+      "sens": 0.6402,
+      "spec": 0.5776
+    },
+    "ZZ (reps=1, lin)": {
+      "auc": 0.4918,
+      "f1": 0.1964,
+      "sens": 0.1797,
+      "spec": 0.8488
+    },
+    "ZZ (reps=2, lin)": {
+      "auc": 0.5557,
+      "f1": 0.1731,
+      "sens": 0.146,
+      "spec": 0.8737
+    },
+    "Pauli XYZ": {
+      "auc": 0.6351,
+      "f1": 0.3766,
+      "sens": 0.5895,
+      "spec": 0.6271
+    },
+    "IQP Encoding": {
+      "auc": 0.6254,
+      "f1": 0.3193,
+      "sens": 0.5808,
+      "spec": 0.5281
+    }
+  },
+  "all_classical": {
+    "SVM (RBF)": {
+      "auc": 0.6663,
+      "f1": 0.3846,
+      "sens": 0.6326,
+      "spec": 0.5983
+    },
+    "Random Forest": {
+      "auc": 0.7009,
+      "f1": 0.3219,
+      "sens": 0.2833,
+      "spec": 0.8986
+    },
+    "XGBoost": {
+      "auc": 0.6757,
+      "f1": 0.3649,
+      "sens": 0.4196,
+      "spec": 0.7847
+    },
+    "Logistic Reg": {
+      "auc": 0.6785,
+      "f1": 0.417,
+      "sens": 0.7014,
+      "spec": 0.5943
+    }
+  }
+}
